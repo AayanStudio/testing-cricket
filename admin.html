@@ -1,0 +1,16 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admin | Cricket Showdown</title>
+<link rel="stylesheet" href="style.css?v=9">
+<style>[hidden]{display:none!important}
+.ad{padding:30px 0}.it{margin-bottom:16px}.fs{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:14px}
+.fs label{display:block;font-size:.82rem;color:var(--mut);margin-bottom:4px}.fs .inp{width:100%;min-width:0}textarea.inp{min-height:70px}input[type=color].inp{padding:2px;height:44px}
+.bar{position:sticky;bottom:0;background:#030812ee;padding:14px;border-top:1px solid var(--line);display:flex;gap:10px;flex-wrap:wrap;justify-content:center;z-index:5}
+.th{width:64px;height:64px;object-fit:cover;border-radius:10px;background:#0006;display:block;margin-bottom:6px}.dng{background:#ff3b3b}#msg{color:#19d3a2;text-align:center;min-height:24px}#toast{position:fixed;top:calc(16px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);z-index:200;display:none;max-width:92vw;padding:14px 24px;border-radius:12px;font-weight:600;font-size:1.05rem;text-align:center;box-shadow:0 10px 40px #000a;animation:rise .25s both}#toast.ok{background:#0c3b2b;border:1px solid #19d3a2;color:#aef5dc}#toast.bad{background:#3b0f0f;border:1px solid #ff3b3b;color:#ffc2c2}</style></head><body>
+<div class="wrap ad"><div class="row" style="justify-content:space-between"><h1 style="font-size:2.6rem">Admin Panel</h1><a class="btn ghost" href="index.html">View site</a></div>
+<p class="mut">Click <b>Save</b> to publish changes instantly to the live site.</p>
+<div id="gate" class="card" style="max-width:380px;margin:30px 0"><h3>Sign in</h3><br>
+<input class="inp" id="em" type="email" placeholder="Email" autocomplete="username" style="width:100%"><br><br>
+<input class="inp" id="pw" type="password" placeholder="Password" autocomplete="current-password" style="width:100%"><br><br>
+<button class="btn" id="go">Enter</button> <span id="er" class="mut"></span></div>
+<div id="panel" hidden><div class="tabs" id="tabs"></div><div id="ed"></div></div></div>
+<div class="bar" id="bar" hidden><button class="btn" id="sv">Save / Update Score</button><button class="btn ghost" id="op">Optimize images</button><button class="btn ghost" id="ex">Export data.js</button><label class="btn ghost">Import<input type="file" id="im" accept=".js,.json" hidden></label><button class="btn ghost dng" id="rs">Reload published</button></div><div id="msg"></div>
+<script src="data.js"></script><script src="config.js?v=2"></script><script src="admin.js?v=8"></script></body></html>

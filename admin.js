@@ -97,7 +97,9 @@ async function login(){
       body:JSON.stringify({email:$("#em").value.trim(),password:$("#pw").value})});
     const j=await r.json();
     if(j.access_token){TOKEN=j.access_token;sessionStorage.tk=TOKEN;if(j.refresh_token)sessionStorage.rt=j.refresh_token;$("#er").textContent="";openAdmin()}
-    else $("#er").textContent=j.error_description||j.msg||"Wrong email or password";
+    else $("#er").textContent =
+  "Error " + r.status + ": " +
+  (j.message || j.error_description || j.msg || JSON.stringify(j));
   }catch(e){$("#er").textContent="Error: "+e.message}
 }
 $("#go").onclick=login;
